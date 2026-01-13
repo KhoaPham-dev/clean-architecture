@@ -1,0 +1,14 @@
+POST http://localhost:8000/products
+content-type: application/json
+
+{
+  "name": "product1",
+  "description": "product1",
+  "stock": 1,
+  "price": 1,
+  "id": 6
+}
+
+###
+
+GET http://localhost:8000/products?limit=5&offset=0
